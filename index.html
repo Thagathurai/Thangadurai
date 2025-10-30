@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Train Ticket Booking</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🚉 Train Ticket Booking</h1>
+  </header>
+
+  <main>
+    <!-- Booking Form -->
+    <form id="bookingForm">
+      <div class="form-group">
+        <label>From</label>
+        <input type="text" id="fromCity" placeholder="City Name" required>
+        <input type="text" id="fromStation" placeholder="Station Name" required>
+      </div>
+
+      <div class="form-group">
+        <label>To</label>
+        <input type="text" id="toCity" placeholder="City Name" required>
+        <input type="text" id="toStation" placeholder="Station Name" required>
+      </div>
+
+      <button type="submit">Search Trains</button>
+    </form>
+
+    <!-- Train Results -->
+    <section id="trainResults"></section>
+  </main>
+</body>
+</html>
